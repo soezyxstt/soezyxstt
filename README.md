@@ -22,19 +22,19 @@ Structured learning platform with assessments, spaced-repetition study, analytic
 
 `Next.js` `TypeScript` `Turso/SQLite` `Cloudflare` `Gemini` `RAG`
 
-[Live](https://zyxacademy.com) · [Case study](https://github.com/soezyxstt/zyx-academy-showcase) · [Authoring MCP](https://github.com/soezyxstt/zyx-authoring-mcp)
+[Live](https://zyxacademy.com) · [Authoring MCP](https://github.com/Zyx-Academy/zyx-authoring-mcp)
 
 ### Me-Bot | Local-First Personal Assistant
 Brain-dump and knowledge workspace with local-first capture, offline sync, AI triage, semantic memory, Google integrations, and agent workflows.
 
 `Next.js` `TypeScript` `IndexedDB` `Cloudflare D1/R2/Vectorize` `Gemini` `PWA`
 
-[Live](https://mebot.adihnursyam.com) · [Case study](https://github.com/soezyxstt/me-bot-showcase)
+[Live](https://mebot.adihnursyam.com)
 
 ### Engineering Portfolio
 Case studies across software, AI, robotics, control systems, embedded engineering, and technical leadership.
 
-[Live](https://adihnursyam.com) · [Repository](https://github.com/soezyxstt/port)
+[Live](https://adihnursyam.com) · [Repository](https://github.com/soezyxstt/engineering-portfolio)
 
 ### Gumelar 2026
 Responsive event website with a custom regional visual identity, countdown, venue information, and mobile-first UI.
@@ -46,7 +46,7 @@ Responsive event website with a custom regional visual identity, countdown, venu
 - [HMM ITB Learning & Community Platform](https://github.com/soezyxstt/hmm-lms): full-stack LMS/PWA with courses, assessments, events, forms, notifications, and admin tools.
 - [2-DOF SCARA Robot](https://github.com/soezyxstt/scara-final-year-project): ESP32 control, trajectory generation, telemetry, experiment tooling, and a browser HMI.
 - [PEMIRA KM ITB 2024](https://github.com/soezyxstt/web-pemira): election platform with typed APIs, auth, relational data, visualization, and Docker workflows.
-- [Zyx Authoring MCP](https://github.com/soezyxstt/zyx-authoring-mcp): public MCP workflows for source ingestion, validation, staging, review, and lifecycle operations.
+- [Zyx Authoring MCP](https://github.com/Zyx-Academy/zyx-authoring-mcp): public MCP workflows for source ingestion, validation, staging, review, and lifecycle operations.
 
 ## Core stack
 
